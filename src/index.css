@@ -1,0 +1,19 @@
+.song-card {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin: 5px 0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.song-card:hover {
+    background-color: #f0f0f0;
+}
+
+.song-card.active {
+    background-color: #e0f7fa;
+    border-color: #00bcd4;
+}
